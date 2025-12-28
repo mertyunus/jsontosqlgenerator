@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 JSON to SQL Generator
 
-## Getting Started
+JSON verilerini saniyeler içinde SQL `CREATE TABLE` ve `INSERT` scriptlerine dönüştüren, tarayıcı tabanlı akıllı bir araçtır. **Next.js 14**, **TypeScript** ve **Tailwind CSS** ile geliştirilmiştir.
 
-First, run the development server:
+## ✨ Özellikler
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **⚡ Anında Dönüştürme:** JSON verinizi yapıştırın ve SQL scriptlerini anında alın.
+- **🧠 Akıllı Tip Tahmini (Type Inference):** Verilerinizi analiz ederek en uygun SQL tipini (`INT`, `DECIMAL`, `BIT`, `DATETIME`, `NVARCHAR`) otomatik algılar.
+- **🛡️ Null Güvenliği:** Boş (`null`) değerleri akıllıca yönetir ve kolonların `Nullable` olup olmayacağına karar verir.
+- **🎨 Modern Arayüz:** **Tailwind CSS** ve **Shadcn UI** ile tasarlanmış temiz ve kullanıcı dostu arayüz.
+- **🌗 Dark/Light Mod:** Göz yormayan tema seçenekleri.
+- **🔒 İstemci Taraflı Çalışma:** Verileriniz asla sunucuya gönderilmez, tamamen tarayıcınızda işlenir. %100 gizlilik sağlar.
+- **💾 Dışa Aktarma Seçenekleri:** Tek tıkla panoya kopyalama veya `.sql` dosyası olarak indirme imkanı.
+- **📊 Veri Önizleme:** İşlenen JSON verilerini tablo formatında inceleyebilme.
+- **📝 Kolon Analizi:** Algılanan şema yapısını ve veri tiplerini detaylı görüntüleme.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Teknoloji Yığını (Tech Stack)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **Framework:** [Next.js 14](https://nextjs.org/) (App Router)
+- **Dil:** [TypeScript](https://www.typescriptlang.org/)
+- **Stil:** [Tailwind CSS](https://tailwindcss.com/)
+- **UI Bileşenleri:** [Shadcn UI](https://ui.shadcn.com/)
+- **İkonlar:** [Lucide React](https://lucide.dev/)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Kurulum ve Çalıştırma
 
-## Learn More
+Projeyi yerel makinenizde çalıştırmak için aşağıdaki adımları izleyin.
 
-To learn more about Next.js, take a look at the following resources:
+### Gereksinimler
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- Node.js 18+ 
+- npm veya yarn
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Kurulum Adımları
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Repoyu klonlayın**
+   ```bash
+   git clone 
+   cd json-sql-generator
+   npm install
+   npm run dev
